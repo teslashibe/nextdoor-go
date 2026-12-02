@@ -5,9 +5,9 @@ import (
 	"strings"
 	"testing"
 
+	"github.com/teslashibe/mcptool"
 	nextdoor "github.com/teslashibe/nextdoor-go"
 	ndmcp "github.com/teslashibe/nextdoor-go/mcp"
-	"github.com/teslashibe/mcptool"
 )
 
 // TestEveryClientMethodIsWrappedOrExcluded fails when a new exported method
