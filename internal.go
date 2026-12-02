@@ -43,7 +43,7 @@ type feedResponse struct {
 	Me struct {
 		PersonalizedFeed struct {
 			FeedItems []feedItem `json:"feedItems"`
-			NextPage  string    `json:"nextPage"`
+			NextPage  string     `json:"nextPage"`
 		} `json:"personalizedFeed"`
 	} `json:"me"`
 }

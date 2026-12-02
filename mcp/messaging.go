@@ -3,8 +3,8 @@ package mcp
 import (
 	"context"
 
-	nextdoor "github.com/teslashibe/nextdoor-go"
 	"github.com/teslashibe/mcptool"
+	nextdoor "github.com/teslashibe/nextdoor-go"
 )
 
 // CreateChannelInput is the typed input for nextdoor_create_channel.
